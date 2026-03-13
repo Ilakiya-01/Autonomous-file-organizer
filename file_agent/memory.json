@@ -1,0 +1,20 @@
+{
+  "keyword_rules": {
+    "resume": "Career",
+    "invoice": "Finance",
+    "leetcode": "DSA Practice",
+    "tweets": "data",
+    "users": "data",
+    "review": "meetings and presentations",
+    "mysql": "Database",
+    "certificate": "Achievements",
+    "bank": "Finance",
+    "readme": "Documents",
+    "unknownfile": "Uncategorized",
+    "tax": "Finance",
+    "cv": "Career",
+    "index": "Code",
+    "insurance": "Finance",
+    "style": "Code"
+  }
+}
